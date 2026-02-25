@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Secrets
+.env
+
+# Logs
+*.log
+logs/
+
+# Data and Artifacts (Optional: keep if you want a ready-to-run repo)
+# data/processed/
+# models/artifacts/*.joblib
+
+# IDE
+.vscode/
+.idea/
+.gemini/
+.agents/
+brain/

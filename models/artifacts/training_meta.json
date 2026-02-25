@@ -1,0 +1,7 @@
+{
+  "best_model_name": "LinearRegression",
+  "model": "LinearRegression",
+  "r2": 0.9996923208236694,
+  "rmse": 0.5600408469783208,
+  "mae": 0.2793039381504059
+}

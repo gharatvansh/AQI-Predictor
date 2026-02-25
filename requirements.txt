@@ -1,0 +1,20 @@
+# Core data science
+pandas
+numpy
+scikit-learn
+xgboost
+shap
+joblib
+
+# Backend
+fastapi
+uvicorn[standard]
+pydantic
+
+# Frontend
+streamlit
+requests
+
+# Visualisation
+matplotlib
+seaborn
